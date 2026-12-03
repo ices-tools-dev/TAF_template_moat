@@ -1,0 +1,2 @@
+﻿StockCode,AssessmentYear,ContactPerson,StockCategory,ModelType,ModelName,Purpose,CatchesLandingsUnits,RecruitmentUnits,StockSizeUnits,ConfidenceIntervalDefinition
+stk,##,assessor@example.org,1,A,model,Advice,t,NE3,t,95.0%
