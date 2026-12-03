@@ -1,2 +1,2 @@
 # TAF_template_moat
-Mother of all templates for TAF
+Mother Of All Templates (MOAT) for TAF
